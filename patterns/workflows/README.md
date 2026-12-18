@@ -6,7 +6,7 @@ Whether you're building autonomous agents or structured workflows, you'll find p
 
 Learn more about the theory and practice behind these patterns:
 - [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) - Anthropic's blog post
-- [Practical LLM Patterns Video Guide](https://youtu.be/tx5OapbK-8A) - Video walkthrough of key concepts by Dave Ebbelaar
+- [Practical LLM Patterns Video Guide](https://youtu.be/tx5OapbK-8A) - Video walkthrough of key concepts
 
 ## Table of Content
 

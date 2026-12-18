@@ -33,16 +33,16 @@ Another key difference is its **native support for MCP**. Instead of inventing i
 
 Finally, Pydantic AI is **observability-first**. Every agent run emits structured traces that integrate seamlessly with any OpenTelemetry backend. That means you can actually debug, test, and measure your AI systems just like any other piece of software.
 
-## How Datalumina Uses Pydantic AI
+## How $shamz Uses Pydantic AI
 
-At [Datalumina](https://www.datalumina.com/), our AI development agency, we build and deploy production-grade AI systems for clients across industries. We use **parts of Pydantic AI**, not the entire stack, because it fits perfectly into our modular approach to building AI applications.
+In this cookbook, Pydantic AI is used for the parts it does best, not the entire stack, because it fits a modular approach to building AI applications.
 
-We rely heavily on:
+It is relied on heavily for:
 
-- **Structured outputs and validation** to guarantee that our model responses conform to strict schemas before entering business logic.  
-- **Easy provider and model switching** to test and compare performance across OpenAI, Anthropic, Google, and other APIs with a single configuration change.  
+- **Structured outputs and validation** to guarantee that model responses conform to strict schemas before entering business logic.
+- **Easy provider and model switching** to test and compare performance across OpenAI, Anthropic, Google, and other APIs with a single configuration change.
 - **Tracing and evaluation** through Langfuse and OpenTelemetry to monitor model behavior, latency, and token usage in production.
 
-However, for orchestration and workflow logic, we use our own internal framework — the [GenAI Launchpad](https://academy.datalumina.com/launchpad) — which provides declarative, FastAPI-based pipelines and background task execution (Celery, Postgres, vector DB, etc.). Pydantic AI plugs neatly into this setup as the engine for structured reasoning and tool invocation.
+For orchestration and workflow logic, pair it with your own composable systems. Pydantic AI plugs neatly into that setup as the engine for structured reasoning and tool invocation.
 
-In short, we use Pydantic AI where it adds clarity, safety, and visibility — and we replace abstraction with our own composable systems where we need flexibility. It’s a perfect balance between using great open-source foundations and keeping full control of how our AI systems run in production.
+In short, use Pydantic AI where it adds clarity, safety, and visibility, and keep full control of how your AI systems run in production.

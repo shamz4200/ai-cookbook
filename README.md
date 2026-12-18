@@ -1,23 +1,34 @@
-# Introduction
+# $shamz AI Cookbook 😶‍🌫️
 
-This Cookbook contains examples and tutorials to help developers build AI systems, offering copy/paste code snippets that you can easily integrate into your own projects.
+![$shamz](assets/005-shamz-gold-logo.jpg)
 
-## About Me
+Examples and tutorials to help developers build AI systems, with copy/paste code snippets you can integrate into your own projects. Curated and branded by $shamz.
 
-Hi! I'm Dave, AI Engineer and founder of Datalumina®. On my [YouTube channel](https://www.youtube.com/@daveebbelaar?sub_confirmation=1), I share practical tutorials that teach developers how to build AI systems that actually work in the real world. Beyond these tutorials, I also help people start successful freelancing careers. Check out the links below to learn more.
+## What's inside
 
-### Explore More Resources
+| Folder | What it covers |
+|---|---|
+| [agents/](agents/) | Agent building blocks and primitives |
+| [frameworks/](frameworks/) | Framework guides, including Pydantic AI |
+| [knowledge/](knowledge/) | Knowledge and memory tooling, including Docling and Mem0 |
+| [mcp/](mcp/) | Model Context Protocol crash course |
+| [models/](models/) | Model provider guides, including OpenAI endpoints, assistants, structured output, responses and video |
+| [patterns/](patterns/) | Workflow and design patterns for reliable systems |
+| [tools/](tools/) | Developer tooling guides, including uv |
 
-Continue learning – wherever you are in your AI journey.  
+![$shamz](assets/008-matrix-contract.jpg)
 
-1. 🧠 **Getting Started with AI & Python**     
-   Dive into foundational content to build your technical base  
-   ▶︎ [Learn Python for AI](https://go.datalumina.com/XRPBiLb)
+## Licence
 
-2. 🛠️ **Learn production-ready AI engineering**   
-   Learn the full GenAI stack, from basics to deployment  
-   ▶︎ [Join the GenAI Accelerator](https://go.datalumina.com/CkIsMAK)
+MIT. Copyright (c) 2026 $shamz. See [LICENSE](LICENSE).
 
-3. 💸 **Launch or grow your freelance AI business**     
-   Discover how to land clients, structure work, and scale  
-   ▶︎ [Find Freelance Projects](https://go.datalumina.com/MVWhVn9)
+![$shamz](assets/016-shamz-gold-monogram.jpg)
+
+---
+
+## Support $shamz
+
+Want to support? Buy and hodl $SHAMZ — contract address: `MCWHtuSiPHvMkLL8sJWJthsafJk8EEyCUQEHJXbpxBA`
+https://pump.fun/coin/MCWHtuSiPHvMkLL8sJWJthsafJk8EEyCUQEHJXbpxBA
+
+Hold the Bullish Clouds NFTs — utility gets built into them once they mint out. Rock one as your PFP to show love. Come join the cult: https://print.world/app/pre-order?collectionId=9fe5fc96-0a44-48da-a604-389a8245cb4d
